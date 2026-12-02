@@ -172,7 +172,7 @@ Microsoft 365 y Microsoft Entra ID / Azure AD, Exchange Online, hosting, dominio
 ## 🚀 Proyectos destacados
 
 ### Clavea — Agenda de clases para academias de formación
-App web instalable en el móvil (**PWA**) en **React 19 y TypeScript** que sustituye la libreta de clases del profesorado: anotaciones con números que se rodean con un toque y tareas para el próximo día, agenda semanal y mensual, temporizador de clase con avisos y control de pagos con las reglas de la academia (alta, mes proporcional y mensualidades de 4 o 5 clases, con historial de horarios). Recordatorios por WhatsApp y email con plantillas editables y **notificaciones push** con la pantalla apagada (Web Push, Edge Function de Supabase y `pg_cron`). Cuentas y datos en **Supabase** (PostgreSQL con políticas RLS por usuario) con copia local para usarla sin conexión, formato JSON propio validado, herramienta de migración desde Excel en Node.js y 50 tests con Vitest. Personalizada para Tu Aula Musical y adaptable a cualquier asignatura.
+App web instalable en el móvil (**PWA**) en **React 19 y TypeScript** que sustituye la libreta de clases del profesorado: anotaciones con números que se rodean con un toque y tareas para el próximo día, agenda semanal y mensual, temporizador de clase con avisos y control de pagos con las reglas de la academia (alta, mes proporcional y mensualidades de 4 o 5 clases, con historial de horarios). Recordatorios por WhatsApp y email con plantillas editables y **notificaciones push** con la pantalla apagada (Web Push, Edge Function de Supabase y `pg_cron`). Cuentas y datos en **Supabase** (PostgreSQL con políticas RLS por usuario) con copia local para usarla sin conexión, formato JSON propio validado, herramienta de migración desde Excel en Node.js, 65 tests con Vitest y demo con datos de ejemplo sin cuenta. Personalizada para Tu Aula Musical y adaptable a cualquier asignatura.
 🔗 [Ver demo](https://clavea.onrender.com) · [Ver repositorio](https://github.com/ecanalesn/clavea)
 
 ### NuestraDespensa — Despensa, lista de la compra y gasto de casa
@@ -192,7 +192,7 @@ Aplicación web en **Java 21 y Spring Boot 4** para el servicio técnico de una 
 🔗 [Ver demo](https://soportesalud.onrender.com) · [Ver repositorio](https://github.com/ecanalesn/soportesalud)
 
 ### Forma-T — Plataforma web de formación online
-Plataforma de aprendizaje autodidacta con catálogo de cursos, solicitudes de matrícula por estados y vídeos de YouTube integrados, con roles de administrador y estudiante comprobados en frontend y backend. Backend en **Laravel 12** (API REST con autenticación Sanctum) y frontend en **React 19** (Vite, Tailwind CSS, Framer Motion). Proyecto final del ciclo, migrado desde PHP y JavaScript vanilla, y desplegado en Render (frontend estático y API con Docker) con base de datos PostgreSQL en Supabase.
+Plataforma de aprendizaje autodidacta con catálogo de cursos, solicitudes de matrícula por estados y vídeos de YouTube integrados, con roles de administrador y estudiante comprobados en frontend y backend. Backend en **Laravel 12** (API REST con autenticación Sanctum) y frontend en **React 19** (Vite, Tailwind CSS, Framer Motion). Proyecto final del ciclo, migrado desde PHP y JavaScript vanilla, y desplegado en Render (frontend estático y API con Docker, con base de datos SQLite que se reinicia con datos de ejemplo).
 🔗 [Ver demo](https://forma-t.onrender.com) · [Ver repositorio](https://github.com/ecanalesn/forma-t)
 
 ### Report Automation Toolkit — Automatización de informes en Python y Java
