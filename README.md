@@ -1,6 +1,6 @@
 # Estefanía Canales
 
-**Full Stack Developer · Analista Técnico Funcional** | Integración de sistemas y APIs REST · Automatización con Python y n8n | Java/Spring Boot · PHP/Laravel · Angular · React · Vue · SQL
+**Full Stack Developer · Analista Técnico Funcional** | Integración de sistemas y APIs REST · Automatización con Python y n8n | Java/Spring Boot · C#/ASP.NET Core · PHP/Laravel · Angular · React · Vue · SQL y PL/SQL
 
 ---
 
@@ -12,7 +12,7 @@ Desde 2022 trabajo en proyectos de los sectores de formación y sanidad: recojo 
 
 Antes trabajé en docencia y en coordinación de formación: era el nexo con empresas del sector STEM para la formación de sus empleados, diseñaba cursos e-learning (eXeLearning, SCORM, H5P) y administraba Moodle. Esta trayectoria me ayuda a entender a fondo los procesos de negocio que automatizo.
 
-Como desarrolladora trabajo con Java/Spring Boot, PHP/Laravel, Angular, React y Vue. Mis proyectos, con demo y código, están en mi [portfolio](https://portfolio-estefaniacanales.netlify.app).
+Como desarrolladora trabajo con Java/Spring Boot, C#/ASP.NET Core, PHP/Laravel, Angular, React y Vue, y con bases de datos PostgreSQL y Oracle (PL/SQL). Mis proyectos, con demo y código, están en mi [portfolio](https://portfolio-estefaniacanales.netlify.app).
 
 ---
 
@@ -39,6 +39,8 @@ Como desarrolladora trabajo con Java/Spring Boot, PHP/Laravel, Angular, React y 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 ---
 
@@ -56,6 +58,7 @@ Como desarrolladora trabajo con Java/Spring Boot, PHP/Laravel, Angular, React y 
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
 ![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=for-the-badge&logo=openstreetmap&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge&logoColor=white)
 
 GeoJSON, servicios WMS (IGN/PNOA), Overpass API y geocodificación con CartoCiudad.
 
@@ -74,6 +77,7 @@ GeoJSON, servicios WMS (IGN/PNOA), Overpass API y geocodificación con CartoCiud
 ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge&logoColor=white)
 ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 Tests unitarios y de integración, y cobertura con JaCoCo y Karma.
 
@@ -86,7 +90,8 @@ Tests unitarios y de integración, y cobertura con JaCoCo y Karma.
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-JPA/Hibernate, H2. Supabase: Auth, políticas RLS, Edge Functions y `pg_cron`.
+Oracle **PL/SQL**: paquetes con procedimientos almacenados, cursores `SYS_REFCURSOR`, bloqueo optimista y errores propios con `RAISE_APPLICATION_ERROR`, llamados desde .NET con ODP.NET.
+JPA/Hibernate, H2. Supabase: Auth, Realtime, políticas RLS, funciones SQL, Edge Functions y `pg_cron`. IndexedDB para datos sin conexión.
 
 ---
 
@@ -97,7 +102,9 @@ JPA/Hibernate, H2. Supabase: Auth, políticas RLS, Edge Functions y `pg_cron`.
 
 SEO on-page (metadatos, datos estructurados JSON-LD), prerenderizado de SPA, Consent Mode v2, medición de eventos de negocio.
 
-PWA: Web App Manifest, Service Worker (funcionamiento sin conexión), notificaciones push (Web Push con claves VAPID), Notifications API y avisos en calendario (iCalendar).
+PWA: Web App Manifest, Service Worker con Workbox (vite-plugin-pwa), apps offline-first con IndexedDB y cola de cambios sincronizada, notificaciones push (Web Push con claves VAPID), Notifications API y avisos en calendario (iCalendar).
+
+APIs del navegador y librerías: escáner de códigos de barras (BarcodeDetector y ZXing), OCR en el móvil con Tesseract.js, lectura de PDF con pdf.js y datos de productos de la API de Open Food Facts.
 
 ---
 
@@ -167,6 +174,14 @@ Microsoft 365 y Microsoft Entra ID / Azure AD, Exchange Online, hosting, dominio
 ### Clavea — Agenda de clases para academias de formación
 App web instalable en el móvil (**PWA**) en **React 19 y TypeScript** que sustituye la libreta de clases del profesorado: anotaciones con números que se rodean con un toque y tareas para el próximo día, agenda semanal y mensual, temporizador de clase con avisos y control de pagos con las reglas de la academia (alta, mes proporcional y mensualidades de 4 o 5 clases, con historial de horarios). Recordatorios por WhatsApp y email con plantillas editables y **notificaciones push** con la pantalla apagada (Web Push, Edge Function de Supabase y `pg_cron`). Cuentas y datos en **Supabase** (PostgreSQL con políticas RLS por usuario) con copia local para usarla sin conexión, formato JSON propio validado, herramienta de migración desde Excel en Node.js y 50 tests con Vitest. Personalizada para Tu Aula Musical y adaptable a cualquier asignatura.
 🔗 [Ver demo](https://clavea.onrender.com) · [Ver repositorio](https://github.com/ecanalesn/clavea)
+
+### NuestraDespensa — Despensa, lista de la compra y gasto de casa
+App web instalable (**PWA**) en **React 19, TypeScript y Tailwind CSS 4** para llevar la despensa, la lista de la compra y el gasto de una casa, compartida entre varios móviles. Funciona **sin conexión**: los datos viven en IndexedDB y cada cambio se encola y se sincroniza con **Supabase** (PostgreSQL con RLS por hogar y Realtime) al recuperar la red; el stock se ajusta con una función SQL atómica para que dos móviles no se pisen. Escáner de códigos de barras con datos y alérgenos de Open Food Facts, importación de tickets (JSON de un asistente de IA, OCR con Tesseract.js o PDF), comparación de precios entre supermercados por kilo, litro o unidad, y gráficas de gasto con Recharts. Desplegada en Render.
+🔗 [Ver demo](https://nuestradespensa.onrender.com) · [Ver repositorio](https://github.com/ecanalesn/nuestradespensa)
+
+### SoporteSalud .NET — Incidencias de clínicas con C#, ASP.NET Core y Oracle PL/SQL
+Versión en **C# y ASP.NET Core MVC (.NET 10)** de SoporteSalud con la lógica de negocio en la base de datos: un paquete **PL/SQL** con procedimientos almacenados para crear, poner en curso, resolver y reabrir tickets, validaciones con errores propios, bloqueo optimista y listados paginados con `SYS_REFCURSOR`, más vistas para los informes de SLA. La aplicación llama a los procedimientos con **ODP.NET**, traduce los errores de Oracle a respuestas RFC 9457 en su API REST y muestra un panel de indicadores con informe mensual en CSV. Oracle 23ai en Docker con datos de demostración, tests con xUnit y CI con GitHub Actions.
+🔗 [Ver repositorio](https://github.com/ecanalesn/soportesalud-net)
 
 ### Mapa Musical Córdoba — Web GIS de la música en la ciudad
 Mapa interactivo en **Angular 20 y Leaflet** con los conservatorios, escuelas de música y salas de concierto de Córdoba en capas temáticas. Mapa base OpenStreetMap u ortofoto PNOA (WMS del IGN), búsqueda, filtro por estilo musical y fichas de cada lugar. Datos en GeoJSON extraídos de OpenStreetMap y una API REST con respaldo local; estado gestionado con signals.
