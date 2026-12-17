@@ -1,6 +1,6 @@
 # Estefanía Canales
 
-**Full Stack Developer · Analista Técnico Funcional** | Integración de sistemas y APIs REST · Automatización con Python y n8n | Java/Spring Boot · C#/ASP.NET Core · PHP/Laravel · Angular · React · Vue · SQL y PL/SQL
+**Full Stack Developer · Analista Técnico Funcional** | Integración de sistemas y APIs REST · Automatización con Python y n8n | Java/Spring Boot · C#/ASP.NET Core · PHP/Laravel · Angular · React · Next.js · Vue · SQL y PL/SQL
 
 ---
 
@@ -12,7 +12,7 @@ Desde 2022 trabajo en proyectos de los sectores de formación y sanidad: recojo 
 
 Antes trabajé en docencia y en coordinación de formación: era el nexo con empresas del sector STEM para la formación de sus empleados, diseñaba cursos e-learning (eXeLearning, SCORM, H5P) y administraba Moodle. Esta trayectoria me ayuda a entender a fondo los procesos de negocio que automatizo.
 
-Como desarrolladora trabajo con Java/Spring Boot, C#/ASP.NET Core, PHP/Laravel, Angular, React y Vue, y con bases de datos PostgreSQL y Oracle (PL/SQL). Mis proyectos, con demo y código, están en mi [portfolio](https://portfolio-estefaniacanales.netlify.app).
+Como desarrolladora trabajo con Java/Spring Boot, C#/ASP.NET Core, PHP/Laravel, Angular, React, Next.js y Vue, y con bases de datos PostgreSQL y Oracle (PL/SQL). Mis proyectos, con demo y código, están en mi [portfolio](https://portfolio-estefaniacanales.netlify.app).
 
 ---
 
@@ -91,7 +91,7 @@ Tests unitarios y de integración, y cobertura con JaCoCo y Karma.
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 Oracle **PL/SQL**: paquetes con procedimientos almacenados, cursores `SYS_REFCURSOR`, bloqueo optimista y errores propios con `RAISE_APPLICATION_ERROR`, llamados desde .NET con ODP.NET.
-JPA/Hibernate, H2. Supabase: Auth, Realtime, políticas RLS, funciones SQL, Edge Functions y `pg_cron`. IndexedDB para datos sin conexión.
+JPA/Hibernate, H2. Supabase: Auth (también en servidor con `@supabase/ssr` y middleware de Next.js), Realtime, políticas RLS, funciones SQL, Edge Functions y `pg_cron`. IndexedDB para datos sin conexión.
 
 ---
 
@@ -118,7 +118,7 @@ Elementor Pro, WPBakery, LearnDash, AffiliateWP, Code Snippets, Edwiser Bridge, 
 
 Service desk: Zoho Desk, Freshdesk, osTicket. ERP en clínicas y centros médicos.
 
-IA generativa: ChatGPT (integrado en el bot de Zoho), Claude y Gemini para requisitos, documentación y casos de prueba.
+IA generativa: API de Gemini integrada en el asistente de Tu Aula Musical (Netlify Functions), ChatGPT integrado en el bot de Zoho, y Claude y Gemini para requisitos, documentación y casos de prueba.
 
 ---
 
@@ -129,6 +129,7 @@ IA generativa: ChatGPT (integrado en el bot de Zoho), Claude y Gemini para requi
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![XAMPP](https://img.shields.io/badge/XAMPP-F0A500?style=for-the-badge&logo=xampp&logoColor=white)
@@ -146,6 +147,11 @@ Metodologías ágiles: Scrum, Kanban. Análisis funcional: toma de requisitos, h
 
 ### 🖥️ Administración de Sistemas
 Microsoft 365 y Microsoft Entra ID / Azure AD, Exchange Online, hosting, dominios, backups, entornos prod/test.
+
+---
+
+### 🔐 Seguridad
+Autenticación y autorización (Supabase Auth, Laravel Sanctum), Row Level Security en PostgreSQL, permisos por rol y mínimo privilegio, gestión de credenciales y claves API, intercambio cifrado con PGP (GnuPG / Kleopatra) y Consent Mode v2.
 
 ---
 
@@ -172,7 +178,7 @@ Microsoft 365 y Microsoft Entra ID / Azure AD, Exchange Online, hosting, dominio
 ## 🚀 Proyectos destacados
 
 ### Clavea — Agenda de clases para academias de formación
-App web instalable en el móvil (**PWA**) en **React 19 y TypeScript** que sustituye la libreta de clases del profesorado: anotaciones con números que se rodean con un toque y tareas para el próximo día, agenda semanal y mensual, temporizador de clase con avisos y control de pagos con las reglas de la academia (alta, mes proporcional y mensualidades de 4 o 5 clases, con historial de horarios). Recordatorios por WhatsApp y email con plantillas editables y **notificaciones push** con la pantalla apagada (Web Push, Edge Function de Supabase y `pg_cron`). Cuentas y datos en **Supabase** (PostgreSQL con políticas RLS por usuario) con copia local para usarla sin conexión, formato JSON propio validado, herramienta de migración desde Excel en Node.js, 65 tests con Vitest y demo con datos de ejemplo sin cuenta. Personalizada para Tu Aula Musical y adaptable a cualquier asignatura.
+App web instalable en el móvil (**PWA**) en **React 19 y TypeScript** que sustituye la libreta de clases del profesorado: anotaciones con números que se rodean con un toque y tareas para el próximo día, agenda semanal y mensual, temporizador de clase con avisos y control de pagos con las reglas de la academia (alta, mes proporcional y mensualidades de 4 o 5 clases, con historial de horarios). Cuenta de solo lectura para cada alumno/a o su familia, con sus tareas, pagos y una gráfica mensual de progreso. Recordatorios por WhatsApp y email con plantillas editables y **notificaciones push** 24 h y 1 h antes de cada clase, también con la pantalla apagada (Web Push, Edge Function de Supabase y `pg_cron`). Cuentas y datos en **Supabase** (PostgreSQL con políticas RLS por usuario) con copia local para usarla sin conexión, formato JSON propio validado, herramienta de migración desde Excel en Node.js, 82 tests con Vitest y demo con datos de ejemplo sin cuenta. Personalizada para Tu Aula Musical y adaptable a cualquier asignatura.
 🔗 [Ver demo](https://clavea.onrender.com) · [Ver repositorio](https://github.com/ecanalesn/clavea)
 
 ### NuestraDespensa — Despensa, lista de la compra y gasto de casa
@@ -183,10 +189,6 @@ App web instalable (**PWA**) en **React 19, TypeScript y Tailwind CSS 4** para l
 Versión en **C# y ASP.NET Core MVC (.NET 10)** de SoporteSalud con la lógica de negocio en la base de datos: un paquete **PL/SQL** con procedimientos almacenados para crear, poner en curso, resolver y reabrir tickets, validaciones con errores propios, bloqueo optimista y listados paginados con `SYS_REFCURSOR`, más vistas para los informes de SLA. La aplicación llama a los procedimientos con **ODP.NET**, traduce los errores de Oracle a respuestas RFC 9457 en su API REST y muestra un panel de indicadores con informe mensual en CSV. Oracle 23ai en Docker con datos de demostración, tests con xUnit y CI con GitHub Actions.
 🔗 [Ver repositorio](https://github.com/ecanalesn/soportesalud-net)
 
-### Mapa Musical Córdoba — Web GIS de la música en la ciudad
-Mapa interactivo en **Angular 20 y Leaflet** con los conservatorios, escuelas de música y salas de concierto de Córdoba en capas temáticas. Mapa base OpenStreetMap u ortofoto PNOA (WMS del IGN), búsqueda, filtro por estilo musical y fichas de cada lugar. Datos en GeoJSON extraídos de OpenStreetMap y una API REST con respaldo local; estado gestionado con signals.
-🔗 [Ver demo](https://mapa-musical-cordoba.onrender.com) · [Ver repositorio](https://github.com/ecanalesn/mapa-musical-cordoba)
-
 ### SoporteSalud — Gestión de incidencias técnicas para clínicas médicas
 Aplicación web en **Java 21 y Spring Boot 4** para el servicio técnico de una red de clínicas: tickets con prioridad, área clínica y estado, objetivos de SLA de respuesta y resolución, y un panel de indicadores para dirección con gráficas de Chart.js e informe mensual exportable a Excel. API REST con errores RFC 9457, 63 tests (JUnit, Mockito) con un 96 % de cobertura, integración continua con GitHub Actions y despliegue con Docker en Render.
 🔗 [Ver demo](https://soportesalud.onrender.com) · [Ver repositorio](https://github.com/ecanalesn/soportesalud)
@@ -195,13 +197,17 @@ Aplicación web en **Java 21 y Spring Boot 4** para el servicio técnico de una 
 Plataforma de aprendizaje autodidacta con catálogo de cursos, solicitudes de matrícula por estados y vídeos de YouTube integrados, con roles de administrador y estudiante comprobados en frontend y backend. Backend en **Laravel 12** (API REST con autenticación Sanctum) y frontend en **React 19** (Vite, Tailwind CSS, Framer Motion). Proyecto final del ciclo, migrado desde PHP y JavaScript vanilla, y desplegado en Render (frontend estático y API con Docker, con base de datos SQLite que se reinicia con datos de ejemplo).
 🔗 [Ver demo](https://forma-t.onrender.com) · [Ver repositorio](https://github.com/ecanalesn/forma-t)
 
+### Tu Aula Musical — Web de clases particulares de música (proyecto propio, 2018 – actualidad)
+SPA en **Vue 3 y Vue Router 4** con catálogo de clases, precios y formularios de contacto y matrícula (Netlify Forms). SEO por ruta con **prerenderizado de cada página con Puppeteer**, URL canónicas, sitemap, redirecciones 301 y datos estructurados JSON-LD. **Asistente de captación con IA** con la **API de Gemini** en una Netlify Function: responde dudas sobre clases, precios y horarios leyendo los mismos JSON que la web, deriva a WhatsApp cuando detecta interés, no pide datos personales y mantiene la clave fuera del navegador. Medición con **Google Tag Manager y GA4**: Consent Mode v2 con banner propio, páginas vistas virtuales, embudo del chat y eventos de negocio documentados en un plan de medición. Gestiono además la plataforma formativa en Moodle y sus contenidos SCORM.
+🔗 [Ver web](https://tuaulamusical.com) · [Ver repositorio](https://github.com/ecanalesn/tuaulamusical)
+
 ### Report Automation Toolkit — Automatización de informes en Python y Java
 Versión anonimizada de las herramientas que uso en producción para convertir exportaciones de WooCommerce en informes de Excel con formato: ventas semanales por categoría, previsión de cobros a plazos, detección de impagos y exportación incremental de conversaciones. En **Python** (pandas, openpyxl, descargas concurrentes) y migrada a **Java 21** (Maven, Apache POI, OpenCSV, `BigDecimal`) con 56 tests en JUnit 5 y CI en Linux y Windows.
 🔗 [Repositorio Python](https://github.com/ecanalesn/automation-reports) · [Repositorio Java](https://github.com/ecanalesn/automation-reports-java)
 
-### Tu Aula Musical — Web de clases particulares de música (proyecto propio, 2018 – actualidad)
-SPA en **Vue 3 y Vue Router 4** con catálogo de clases, precios y formularios de contacto y matrícula (Netlify Forms). SEO por ruta con **prerenderizado de cada página con Puppeteer**, URL canónicas, sitemap, redirecciones 301 y datos estructurados JSON-LD. Medición con **Google Tag Manager y GA4**: Consent Mode v2 con banner propio, páginas vistas virtuales y eventos de negocio documentados en un plan de medición. Gestiono además la plataforma formativa en Moodle y sus contenidos SCORM.
-🔗 [Ver web](https://tuaulamusical.com) · [Ver repositorio](https://github.com/ecanalesn/tuaulamusical)
+### Mapa Musical Córdoba — Web GIS de la música en la ciudad
+Mapa interactivo en **Angular 20 y Leaflet** con los conservatorios, escuelas de música y salas de concierto de Córdoba en capas temáticas. Mapa base OpenStreetMap u ortofoto PNOA (WMS del IGN), búsqueda, filtro por estilo musical y fichas de cada lugar. Datos en GeoJSON extraídos de OpenStreetMap y una API REST con respaldo local; estado gestionado con signals.
+🔗 [Ver demo](https://mapa-musical-cordoba.onrender.com) · [Ver repositorio](https://github.com/ecanalesn/mapa-musical-cordoba)
 
 ### Portfolio personal
 SPA en **Vue 3 y Vite** con mi perfil, experiencia por áreas, formación, proyectos con demo y código, y habilidades. Bilingüe (español e inglés) con un sistema de traducciones propio, tema claro y oscuro, formulario de contacto con Netlify Forms, accesibilidad (ARIA, foco visible, `prefers-reduced-motion`) y SEO con Open Graph y Twitter Cards.
